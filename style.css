@@ -1,0 +1,62 @@
+body {
+    /* Screen ke size ko cover kare */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Background ke liye halka sa pink/red color */
+    background-color: #ffe0e6; 
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+    max-width: 90%; /* Mobile screens ke liye */
+    width: 350px;
+}
+
+/* Button ki styling */
+#surpriseButton {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: white;
+    background-color: #ff4d6d; /* Red/Pink color */
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#surpriseButton:hover {
+    background-color: #e6394f;
+    transform: scale(1.05);
+}
+
+/* Message ko chupa ke rakhega shuru mein */
+.hidden {
+    display: none;
+}
+
+/* I Love You message ki khubsurat styling */
+.love-text {
+    font-family: 'Georgia', serif; /* Acha font */
+    font-size: 3.5em; /* Bada size */
+    color: #ff4d6d;
+    margin-top: 50px;
+    /* Message ko aur zyada attractive banane ke liye */
+    text-shadow: 3px 3px #f7b7c2, 
+                 6px 6px #ffffff;
+    opacity: 0; /* Shuru mein chupa hua */
+    animation: fadeIn 2s forwards; /* Animated tareeqay se nazar aayega */
+}
+
+/* Animation for the message */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
